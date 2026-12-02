@@ -26,7 +26,3 @@ Buscar dados é um efeito colateral, porque depende de algo externo ao cálculo 
 ### Como try/catch e response.ok ajudam nos erros?
 
 O `try/catch` captura erros de rede, como falta de internet ou falha na requisição. Já o `fetch` não considera respostas HTTP como 404 um erro automaticamente. Por isso verificamos `response.ok`: quando é `false`, lançamos um erro próprio e conseguimos mostrar uma mensagem adequada para o usuário.
-
-## Link do GitHub
-
-Será adicionado manualmente após a criação do repositório.
